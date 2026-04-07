@@ -1,39 +1,29 @@
+# 📊 ProgressView Gauge
 
-# 🚀 Getting Started
+A SwiftUI example demonstrating ProgressView and Gauge components for iOS apps.
 
-## 1. Clone the Repo
-```bash
-git clone https://github.com/NDCSwift/REPO-NAME.git
-cd REPO-NAME
-```
-Or select “Clone Git Repository…” when Xcode launches.
+## 📖 What this is
+This project shows how to implement ProgressView and Gauge in SwiftUI to display loading states and data values. It covers linear and circular progress styles, custom labels, and Gauge configurations. A solid reference for any app that needs to communicate progress or measurements to the user.
 
-⸻
+## ✅ Why you'd use it
+- **Multiple progress styles** — linear, circular, and indeterminate variations all shown
+- **Gauge component included** — learn how to use the newer Gauge view for data display
+- **Customizable and practical** — see how to style and label each component for real apps
 
-## 2. Open in Xcode
-	•	Double-click the .xcodeproj or .xcworkspace.
+[![Watch on YouTube](https://img.shields.io/badge/YouTube-Watch%20the%20Tutorial-red?style=for-the-badge&logo=youtube)](https://youtu.be/xx4ke5Ds8W0)
 
-⸻
+## 🚀 Getting Started
+1. Clone the repo
+2. Open `ProgressView_Gauge.xcodeproj` in Xcode
+3. Select your target device or simulator
+4. Update the bundle ID if needed
+5. Build and run
 
-## 3. Set Your Development Team
+## 📝 Notes
+- Built with SwiftUI
+- Requires Xcode 14+
 
-In Xcode, navigate to:
-
-TARGET → Signing & Capabilities → Team
-	
-    •	Select your personal or organizational team.
-
-⸻
-
-## 4. Update the Bundle Identifier
-	•	Change com.example.MyApp to a unique identifier (e.g., com.yourname.MyApp).
-
-⸻
-
-🛠️ Notes
-
-	•	If you see a code signing error, check that Team and Bundle ID are set.
-	•	If building for a device, ensure your provisioning profile supports the required capabilities (Push, iCloud, etc.).
-
-📺 YouTube
-[Click here to check out the guide on YouTube](https://youtu.be/xx4ke5Ds8W0)
+## ⚙️ Requirements
+- iOS 16+
+- Xcode 14+
+- Swift 5.7+
